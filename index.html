@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">API</span>
+        FakeStore Products
+      </div>
+      <button id="fetchBtn">Reload Products</button>
+    </nav>
+
+    <div class="container">
+      <div class="heading">
+        <div>
+          <h2>Product Catalog</h2>
+          <p>Asynchronous data fetching demonstration</p>
+        </div>
+        <span id="message">No products loaded</span>
+      </div>
+
+      <select id="category">
+        <option value="all">All Categories</option>
+      </select>
+
+      <div id="products"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
